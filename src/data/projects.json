@@ -1,7 +1,7 @@
 {
   "eyebrow": "Our projects",
   "heading": [{ "t": "Ideas you can " }, { "t": "explore.", "grad": true }],
-  "text": "Concept Visualization in action: ten interactive websites that turn big subjects into maps, libraries and quizzes, so that learners can see how things connect.",
+  "text": "Concept Visualization in action: fifteen interactive websites that turn big subjects into maps, libraries and quizzes, so that learners can see how things connect.",
   "openLabel": "Visit website",
   "previewAlt": "Preview of",
   "items": [
@@ -11,6 +11,27 @@
       "category": "Computer Science",
       "text": "A complex subject becomes clear when you can see its shape. We map computer science in Bangla, from transistors to AI, with 133 lessons and 28 interactive labs.",
       "tags": ["Bangla", "Interactive labs", "Quiz"]
+    },
+    {
+      "slug": "ml-atlas",
+      "title": "Machine Learning Atlas",
+      "category": "AI & Machine Learning",
+      "text": "Hard ideas open up when you can experiment with them. Go from the maths behind AI to Transformers in Bangla, through 110 lessons and 40 interactive labs.",
+      "tags": ["Bangla", "Deep learning", "Interactive labs"]
+    },
+    {
+      "slug": "llm-atlas",
+      "title": "LLM Atlas",
+      "category": "Language Models",
+      "text": "Using AI well starts with understanding it. See how large language models read, predict and learn, test them in hands-on labs, and find out where they fail.",
+      "tags": ["LLMs", "Interactive labs", "Quiz"]
+    },
+    {
+      "slug": "devops-atlas",
+      "title": "DevOps Atlas",
+      "category": "DevOps & Cloud",
+      "text": "An idea creates value when it runs reliably. Follow the whole path from code to production in Bangla, with 85 lessons and 32 interactive labs.",
+      "tags": ["Bangla", "Cloud", "Interactive labs"]
     },
     {
       "slug": "port-visualizer",
@@ -55,11 +76,25 @@
       "tags": ["World map", "Organisations", "Geography"]
     },
     {
+      "slug": "sentinel-atlas",
+      "title": "Sentinel Atlas",
+      "category": "Remote Sensing",
+      "text": "Complex problems look clearer from above. Explore the Sentinel satellites with live models and see how their data helps map floods, crops and forests.",
+      "tags": ["Satellites", "Live models", "Quiz"]
+    },
+    {
       "slug": "bangla-word-atlas",
       "title": "Bangla Word Atlas",
       "category": "Bangla Literature",
       "text": "অক্ষরলোক brings 40 writers of Bangla literature into one place, with memory aids, timelines and quizzes that help their stories stay with you.",
       "tags": ["Bangla", "Writers", "Memory aids"]
+    },
+    {
+      "slug": "bangla-grammar-atlas",
+      "title": "Bangla Grammar Atlas",
+      "category": "Bangla Grammar",
+      "text": "A big syllabus feels smaller on one map. 16 topics and 1,646 entries of Bangla grammar, with shortcuts, cheat sheets and quizzes for job exam preparation.",
+      "tags": ["Bangla", "Shortcuts", "Quiz"]
     },
     {
       "slug": "lit-visualizer",
