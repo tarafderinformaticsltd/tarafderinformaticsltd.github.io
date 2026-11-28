@@ -267,3 +267,26 @@ h1,h2,h3,h4{font-family:var(--font-head);letter-spacing:-.025em;line-height:1.08
 .btn-white:hover{transform:translateY(-2px);box-shadow:0 14px 30px -10px rgba(0,0,0,.4)}
 .band .btn-white{background:#fff;color:var(--fg)}
 .hero h1{display:block}
+
+/* ---------- projects ---------- */
+.section.projects{padding-top:0}
+.project-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem}
+@media(min-width:768px){.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.project{display:flex;flex-direction:column;overflow:hidden;background:var(--card);border:1px solid var(--border);border-radius:1.75rem;box-shadow:var(--shadow-card)}
+.project.reveal.in{transition:opacity .8s,transform .35s,box-shadow .35s,border-color .35s}
+.project.reveal.in:hover,.project.reveal.in:focus-visible{transform:translateY(-6px);box-shadow:0 24px 50px -18px rgba(14,34,48,.22);border-color:#c5dadb}
+.project:focus-visible{outline:3px solid var(--teal-mid);outline-offset:3px}
+.p-preview{overflow:hidden;border-bottom:1px solid var(--border)}
+.p-bar{display:flex;align-items:center;gap:.35rem;padding:.65rem 1rem;background:var(--muted);border-bottom:1px solid var(--border)}
+.p-bar i{width:.6rem;height:.6rem;border-radius:50%;background:#d3dfe1}
+.p-bar i:nth-child(1){background:#f7971c}.p-bar i:nth-child(2){background:#3bbbac}
+.p-bar span{margin-left:.6rem;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.72rem;color:var(--muted-fg)}
+.p-preview img{display:block;width:100%;height:auto;aspect-ratio:15/8;transition:transform .5s}
+.project:hover .p-preview img{transform:scale(1.03)}
+.p-body{display:flex;flex:1;flex-direction:column;align-items:flex-start;padding:1.5rem 1.75rem 1.75rem}
+.p-body .kicker{font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--orange-deep)}
+.p-body h3{font-size:1.5rem;font-weight:700;margin:.5rem 0 .75rem}
+.p-body p{color:var(--muted-fg)}
+.p-body .tags{display:flex;flex-wrap:wrap;gap:.45rem;margin:1.25rem 0 1.5rem}
+.p-body .link{margin-top:auto}
+.project:hover .link svg{transform:translate(3px,-3px)}

@@ -1,0 +1,79 @@
+{
+  "eyebrow": "Our projects",
+  "heading": [{ "t": "Ideas you can " }, { "t": "explore.", "grad": true }],
+  "text": "Concept Visualization in action: ten interactive websites that turn big subjects into maps, libraries and quizzes, so that learners can see how things connect.",
+  "openLabel": "Visit website",
+  "previewAlt": "Preview of",
+  "items": [
+    {
+      "slug": "cs-atlas",
+      "title": "CS Atlas",
+      "category": "Computer Science",
+      "text": "A complex subject becomes clear when you can see its shape. We map computer science in Bangla, from transistors to AI, with 133 lessons and 28 interactive labs.",
+      "tags": ["Bangla", "Interactive labs", "Quiz"]
+    },
+    {
+      "slug": "port-visualizer",
+      "title": "Port Visualizer",
+      "category": "Networking",
+      "text": "Good engineering means weighing access against risk. Explore 203 service defaults, check their security status and turn that understanding into firewall rules.",
+      "tags": ["Network ports", "Security", "Firewall rules"]
+    },
+    {
+      "slug": "code-founders-atlas",
+      "title": "Code Founders Atlas",
+      "category": "Innovation Stories",
+      "text": "Every venture starts with someone who chose to build. Meet the people behind 100 programming languages and 100 technologies, and find the spark for your own.",
+      "tags": ["Founders", "Timeline", "Lineage"]
+    },
+    {
+      "slug": "tech-name-atlas",
+      "title": "Tech Name Atlas",
+      "category": "Technology",
+      "text": "Curiosity is where problem solving begins. Discover what 228 languages and technologies do, and the story of why each one is called that.",
+      "tags": ["Name origins", "By task", "Quiz"]
+    },
+    {
+      "slug": "math-atlas",
+      "title": "Math Atlas",
+      "category": "Mathematics",
+      "text": "Systems thinking, applied to mathematics: 32 connected chapters on one map, with 124 shortcut techniques and 984 quiz questions to practise in Bangla.",
+      "tags": ["Bangla", "Shortcuts", "Visuals"]
+    },
+    {
+      "slug": "bangladesh-atlas",
+      "title": "Bangladesh Atlas",
+      "category": "Our Country",
+      "text": "We are rooted in Bangladesh, and this is our way of seeing it better: 64 districts, 46 rivers and 121 places brought together on one living map.",
+      "tags": ["Bangla", "Interactive map", "History"]
+    },
+    {
+      "slug": "international-atlas",
+      "title": "International Atlas",
+      "category": "World Affairs",
+      "text": "Ideas born in Rangpur can look at the whole world. Move through 195 countries, 141 organisations and 182 places on a single zoomable map.",
+      "tags": ["World map", "Organisations", "Geography"]
+    },
+    {
+      "slug": "bangla-word-atlas",
+      "title": "Bangla Word Atlas",
+      "category": "Bangla Literature",
+      "text": "অক্ষরলোক brings 40 writers of Bangla literature into one place, with memory aids, timelines and quizzes that help their stories stay with you.",
+      "tags": ["Bangla", "Writers", "Memory aids"]
+    },
+    {
+      "slug": "lit-visualizer",
+      "title": "Lit Visualizer",
+      "category": "English Literature",
+      "text": "Literature is easier to remember when you can trace its connections. Journey from Chaucer to Hemingway through 40 writers and 348 works.",
+      "tags": ["Writers", "Connections", "Memory cards"]
+    },
+    {
+      "slug": "word-visualizer",
+      "title": "Word Visualizer",
+      "category": "Vocabulary",
+      "text": "Clear ideas need clear words. Build your English through 216 key words in 18 meaning groups, each with its Bangla meaning, synonyms and antonyms.",
+      "tags": ["Synonyms", "Prepositions", "Word map"]
+    }
+  ]
+}
